@@ -1,0 +1,1 @@
+{"dependencies":{"ws":"^8.23.4"},"description":"Safa — English voice booking agent built on Twilio Conversation Relay","engines":{"node":">=18"},"license":"MIT","main":"server.js","name":"safa-voice-agent","scripts":{"start":"node server.js","test":"node test/agent.test.js"},"type":"module","version":"1.0.0"}

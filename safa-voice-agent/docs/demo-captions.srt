@@ -1,0 +1,59 @@
+1
+00:00:00,000 --> 00:00:08,200
+Narrator: Clinics miss calls every day. This is Safa, an AI receptionist built on Twilio Conversation Relay. Let's call her.
+
+2
+00:00:08,600 --> 00:00:19,200
+Safa: Hello, this is Safa from Noor Clinic. I can book your appointment right now. What do you need today: a general checkup, dental cleaning, physiotherapy, or an eye exam?
+
+3
+00:00:19,600 --> 00:00:22,400
+Sara: Hi, I need a dental cleaning.
+
+4
+00:00:22,800 --> 00:00:31,920
+Safa: Great, a dental cleaning. We have today at 4 PM, today at 6 PM, tomorrow at 10 AM, tomorrow at 1 PM. Which time suits you?
+
+5
+00:00:32,320 --> 00:00:34,800
+Sara: Tomorrow at 10, please.
+
+6
+00:00:35,200 --> 00:00:39,840
+Safa: Perfect, tomorrow at 10 AM. May I have your first name for the booking?
+
+7
+00:00:40,240 --> 00:00:42,040
+Sara: My name is Sara.
+
+8
+00:00:42,440 --> 00:00:53,360
+Safa: All set, Sara. Your dental cleaning is booked for tomorrow at 10 AM. Your confirmation code is SF-6364. We will send an SMS reminder. Anything else?
+
+9
+00:00:53,760 --> 00:00:59,760
+Narrator: A second caller asks about prices, then asks for a human. Safa handles both.
+
+10
+00:01:00,160 --> 00:01:02,440
+Caller: How much is an eye exam?
+
+11
+00:01:02,840 --> 00:01:11,600
+Safa: A general checkup is 15 dinars, dental cleaning 20, physiotherapy 25, and an eye exam 12. Shall I book one for you?
+
+12
+00:01:12,000 --> 00:01:14,720
+Caller: Actually, can I speak to a human?
+
+13
+00:01:15,120 --> 00:01:19,680
+Safa: Of course. I will transfer you to our front desk now. Please hold for a moment.
+
+14
+00:01:20,080 --> 00:01:36,120
+Narrator: How it works: Twilio Conversation Relay streams the call over a WebSocket to a tiny Node server. The dialogue engine books with zero API keys, so it never fails mid call. Tests are included, and the code is M I T licensed.
+
+15
+00:01:36,520 --> 00:01:41,040
+Narrator: Safa. Every call answered. Every patient booked. Thanks for watching.
